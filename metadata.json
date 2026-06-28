@@ -1,0 +1,6 @@
+{
+  "name": "Aero Air Quality Chatbot",
+  "description": "An interactive air quality chatbot featuring Aero, a supportive bird persona, providing forecasts, commute advice, and medical alerts for at-risk groups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
